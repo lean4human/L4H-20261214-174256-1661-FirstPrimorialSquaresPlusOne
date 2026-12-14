@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "decbc360fc1ad93716d7f67f1a1dc7b5e9e0faf3c8636dbd8443c3a446c7a58c",
-      "source": {
-        "revision": "d079ef836158b9efcea6bcb9a95b4636dd02ba9a",
-        "path": "README.md",
-        "sha256": "ef219c9b7b938a91fc4d1ba161d2f0a59cfbdf2a677ee6f3e7ed4b91e83ac76e",
-        "authors": [
-          "Vincenzo Librandi"
-        ],
-        "locator": "Supplementary table, line 12",
-        "prior_credit": "Vincenzo Librandi contributed this supplementary table to the sequence introduced by John M. Campbell."
-      },
       "reading": {
         "en": {
           "statement": "The archived table has exactly 191 values. Each row from index zero through index 190 equals the square of the corresponding primorial plus one.",
@@ -35,7 +23,43 @@
           "title": "素数连乘积平方加一的初始数表",
           "value": "逐行核对原表的具体数值，覆盖首末两项及中间每一行。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first row has index zero and value two. Index one hundred and ninety is included.",
+        "correspondence": {
+          "conclusion": "The archived table has exactly 191 values. Each row from index zero through index 190 equals the square of the corresponding primorial plus one.",
+          "correspondence": "Each archived numeral is encoded by the exact integer square root of its predecessor. Squaring and adding one restores the table before checking the length and every row.",
+          "definitions": "For each nonnegative integer n, take the product of the first n primes, square it and add one. The empty product is one.",
+          "hypotheses": "For each nonnegative integer n, take the product of the first n primes, square it and add one. The empty product is one.",
+          "reviewer": "site-review-HQAbZaNrlnQ7Ek7HOlejakWT7GSTLtThVWyZxOh5e0Q",
+          "scope": "Supplementary table, line 12",
+          "source_statement": "Table of n, a(n) for n = 0..190"
+        },
+        "dependencies": "Mathlib natural prime enumeration and finite products. The archived values come from the cited OEIS supplementary table.",
+        "domains": "Natural number indices with zero designating the empty product. Prime enumeration starts with two.",
+        "evidence": {
+          "audit_sha256": "b1a4ce790e7f41bd608f627011eab8c1323f02aab9bbe104951120c4d0284483",
+          "owner_pull_request": 1,
+          "proposal_sha256": "72fd417c590e0b9b9684571336fa8464eac0b3addff5649d38be0e3ade589cf8"
+        },
+        "nonvacuity": "The products exist at all natural indices. The first four values are two, five, thirty seven and nine hundred and one.",
+        "preparer": "site-publication-d079ef836158b9efcea6bcb9a95b4636dd02ba9a",
+        "reviewer": "site-review-HQAbZaNrlnQ7Ek7HOlejakWT7GSTLtThVWyZxOh5e0Q",
+        "source_sha256": "ef219c9b7b938a91fc4d1ba161d2f0a59cfbdf2a677ee6f3e7ed4b91e83ac76e",
+        "target_digest": "decbc360fc1ad93716d7f67f1a1dc7b5e9e0faf3c8636dbd8443c3a446c7a58c"
+      },
+      "source": {
+        "authors": [
+          "Vincenzo Librandi"
+        ],
+        "locator": "Supplementary table, line 12",
+        "path": "README.md",
+        "prior_credit": "Vincenzo Librandi contributed this supplementary table to the sequence introduced by John M. Campbell.",
+        "revision": "d079ef836158b9efcea6bcb9a95b4636dd02ba9a",
+        "sha256": "ef219c9b7b938a91fc4d1ba161d2f0a59cfbdf2a677ee6f3e7ed4b91e83ac76e"
+      },
+      "state": "ready",
+      "target_digest": "decbc360fc1ad93716d7f67f1a1dc7b5e9e0faf3c8636dbd8443c3a446c7a58c"
     }
   }
 }

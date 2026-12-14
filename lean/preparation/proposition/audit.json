@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero has root one and yields two. Index one hundred and ninety includes the prime eleven hundred and fifty one as its final factor. The next index is outside the domain.",
+      "clause": "source-claim",
+      "conclusion": "The conjunction requires exactly the specified number of rows and equality at each position to the corresponding primorial expression.",
+      "definitions": "The list is made of fixed numerals. Mapping square plus one over them recovers the archived terms, and optional lookup distinguishes a missing row from a numerical zero.",
+      "dependencies": "Finite lists, optional lookup, the first primes in increasing order and arithmetic on natural numbers suffice. I also compared the table license against the cited license file.",
+      "hypotheses": "Only the displayed table and the defining function are used. The list is fixed before quantifying over indices and cannot be chosen to make the result true.",
+      "nonvacuity": "All one hundred and ninety one indices were independently reconstructed by trial division. Both the decimal rows and the literal roots matched in order.",
+      "quantifiers": "The length equality holds separately from the universal test over the finite type of exactly one hundred and ninety one legal indices.",
+      "scope_and_credit": "The supplementary table on line twelve has its own contributor and separate data terms in both language versions. Its finite scope does not imply the infinitude claim.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "72fd417c590e0b9b9684571336fa8464eac0b3addff5649d38be0e3ade589cf8",
+  "repository": "lean4human/L4H-20261214-174256-1661-FirstPrimorialSquaresPlusOne",
+  "reviewer_operation": "site-review-HQAbZaNrlnQ7Ek7HOlejakWT7GSTLtThVWyZxOh5e0Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Line twelve points to a table beginning at zero and ending at one hundred and ninety. I downloaded the linked rows, checked every index and compared the square plus one of each literal root against the corresponding original decimal. I also independently generated successive primes and checked all literal roots against their initial products. The target therefore represents the stated data without relying on a formula to generate its list of roots.",
+  "source_digest": "ef219c9b7b938a91fc4d1ba161d2f0a59cfbdf2a677ee6f3e7ed4b91e83ac76e",
+  "target_id": "proposition"
+}
