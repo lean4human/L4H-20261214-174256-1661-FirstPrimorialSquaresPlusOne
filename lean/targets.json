@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-174256-1661-FirstPrimorialSquaresPlusOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "decbc360fc1ad93716d7f67f1a1dc7b5e9e0faf3c8636dbd8443c3a446c7a58c",
+      "source": {
+        "revision": "d079ef836158b9efcea6bcb9a95b4636dd02ba9a",
+        "path": "README.md",
+        "sha256": "ef219c9b7b938a91fc4d1ba161d2f0a59cfbdf2a677ee6f3e7ed4b91e83ac76e",
+        "authors": [
+          "Vincenzo Librandi"
+        ],
+        "locator": "Supplementary table, line 12",
+        "prior_credit": "Vincenzo Librandi contributed this supplementary table to the sequence introduced by John M. Campbell."
+      },
+      "reading": {
+        "en": {
+          "statement": "The archived table has exactly 191 values. Each row from index zero through index 190 equals the square of the corresponding primorial plus one.",
+          "title": "The initial table of squared primorials plus one",
+          "value": "The exact ordered numerals permit checking every table entry independently of asymptotic questions."
+        },
+        "zh": {
+          "statement": "存档表恰有 191 项。下标零至 190 的每项都等于对应的素数连乘积的平方加一。",
+          "title": "素数连乘积平方加一的初始数表",
+          "value": "逐行核对原表的具体数值，覆盖首末两项及中间每一行。"
+        }
+      }
+    }
+  }
 }
